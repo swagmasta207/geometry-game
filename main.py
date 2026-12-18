@@ -1,6 +1,8 @@
 def main():
-    print("hello, Gemoetry game")
-    print(10 / 0)
+    width = 4
+    height = 5
+    area = width + height
+    print(f"Rectangle area: {area}")
 
-if __name__== "__main__":
+if __name__ == "__main__":
     main()
