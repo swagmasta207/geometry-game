@@ -1,4 +1,4 @@
-def main():    
+def main()
     print("hello, Gemoetry game")
 
 if __name__== "__main__":
